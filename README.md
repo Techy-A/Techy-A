@@ -7,10 +7,12 @@
 </picture>
 
 <p>
+  <a href="https://aryanawasthi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-aryanawasthi.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Techy-A/Techy-A/blob/main/AryanAwasthi.pdf"><img src="https://img.shields.io/badge/Resume-PDF-f2a33b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/aryan--awasthi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:aryanawasthi017@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Techy-A/shl-grammar-scoring"><img src="https://img.shields.io/badge/Kaggle-SHL%20Hiring%20Assessment%202026-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle: SHL Hiring Assessment 2026" /></a>
+  <a href="https://www.kaggle.com/aryanawasthiteykik"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://collegebot-thapar.streamlit.app/"><img src="https://img.shields.io/badge/Live%20demo-CollegeBot-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="CollegeBot live demo" /></a>
 </p>
 
 <p>
@@ -44,7 +46,7 @@ timeline
     2023 : Started ENC at Thapar Institute of Engineering and Technology
          : Team Fateh, low voltage systems
     2024 : Stock direction prediction with ML and BiLSTM
-    2025 : CollegeBot, an end-to-end RAG chatbot
+    2025 : CollegeBot, an end-to-end RAG chatbot (live on Streamlit)
     2026 : AI Research Intern at Appy Pie (Pixazo)
          : Self-pruning neural network (Tredence case study)
          : SHL Hiring Assessment 2026 on Kaggle (spoken grammar scoring)
@@ -103,7 +105,7 @@ timeline
 
 | Project | What it does | Numbers |
 |:--|:--|:--|
-| [**CollegeBot**](https://github.com/Techy-A/collegebot-rag) | Grounded RAG assistant for college questions: hybrid FAISS + BM25 retrieval with reciprocal rank fusion, Groq Llama 3.1, cited answers and explicit refusals in a Streamlit app, a two-layer evaluation harness and a QLoRA fine-tuning pipeline for Phi-3-mini and Mistral-7B | **88.6%** of facts reach the context (up from 77.1%), 2,185 chunks from 24 documents, 64 offline tests |
+| [**CollegeBot**](https://github.com/Techy-A/collegebot-rag) &middot; [**Live demo**](https://collegebot-thapar.streamlit.app/) | Grounded RAG assistant for Thapar students, applicants and parents: hybrid FAISS + BM25 retrieval with reciprocal rank fusion, cited answers and explicit refusals, five safety layers (including Llama Prompt Guard 2), campus and Patiala maps, and a two-layer evaluation harness | Hybrid search lifts facts reaching the model from **77.1% to 88.6%**; 2,210 chunks from 27 documents; 161 offline tests; 0 of 3 attacks answered |
 | [**IMAGE-LLP-VISION**](https://github.com/Techy-A/IMAGE-LLP-VISION) | Pairwise evaluation arena for text-to-image models: images compete in round-robin tournaments within each prompt group, judged by 5 scorers (PickScore, HPSv2, ImageReward, VQAScore, VLM-as-a-judge) and ranked with Elo and Bradley-Terry MLE. Checkpointing, heatmaps and CSV/JSON export | 5 scorers, runs fully local, zero API cost |
 | [**Self-Pruning Neural Network**](https://github.com/Techy-A/Self-Pruning-Neural-Network---Tredence-Analytics) | PyTorch network on CIFAR-10 where every weight has a learnable gate, so the model sparsifies itself while it trains. Tredence AI Engineering case study | Sparse model, no separate pruning step |
 | [**Stock Market Direction**](https://github.com/Techy-A/Stock-Market-Prediction-Analysis) | 5 years of market data, 50+ features (RSI, MACD, Bollinger Bands, lags), Random Forest vs XGBoost vs BiLSTM with time-aware validation, plus a backtester | Sharpe ratio, returns and drawdown |
@@ -162,7 +164,7 @@ timeline
 
 <div align="center">
 
-**Let's build something.** Reach me on [LinkedIn](https://www.linkedin.com/in/aryan--awasthi) or at [aryanawasthi017@gmail.com](mailto:aryanawasthi017@gmail.com).
+**Let's build something.** See [my portfolio](https://aryanawasthi.vercel.app/), reach me on [LinkedIn](https://www.linkedin.com/in/aryan--awasthi) or at [aryanawasthi017@gmail.com](mailto:aryanawasthi017@gmail.com).
 
 </div>
 
