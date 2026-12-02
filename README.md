@@ -158,7 +158,7 @@ timeline
 
 ![Followers](https://img.shields.io/github/followers/Techy-A?style=for-the-badge&color=2c5364&label=followers)
 ![Stars](https://img.shields.io/github/stars/Techy-A?style=for-the-badge&color=2c9fbf&label=stars%20earned)
-![Repos](https://img.shields.io/badge/public%20repos-14-f2a33b?style=for-the-badge)
+![Repos](https://img.shields.io/badge/public%20repos-16-f2a33b?style=for-the-badge)
 
 </div>
 

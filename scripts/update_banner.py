@@ -127,8 +127,9 @@ README = ASSETS.parent / 'README.md'
 def render(n):
     # A new image address whenever the count changes, so GitHub's image cache cannot show an old banner
     readme = README.read_text(encoding='utf-8')
-    README.write_text(re.sub(r'(assets/header-(?:dark|light)\.svg)\?v=[\w-]+', rf'\1?v=repos{n}', readme),
-                      encoding='utf-8')
+    readme = re.sub(r'(assets/header-(?:dark|light)\.svg)\?v=[\w-]+', rf'\1?v=repos{n}', readme)
+    readme = re.sub(r'public%20repos-\d+', f'public%20repos-{n}', readme)      # the "GitHub in numbers" badge
+    README.write_text(readme, encoding='utf-8')
     for f in BANNERS:
         s = f.read_text(encoding='utf-8')
         s = re.sub(r'    <!-- earth-defs:start -->.*?<!-- earth-defs:end -->', lambda _: earth_defs(), s, flags=re.S)
