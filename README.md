@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg" />
-  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg" width="100%" alt="Aryan Awasthi: SHL spoken grammar scoring with out-of-fold Pearson 0.915, 15 AI models ranked, a gate that catches 37 of 37 noise clips, 88.6% RAG retrieval hit rate" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg" width="100%" alt="Aryan Awasthi: data analytics, machine learning and statistical modeling, ENC at Thapar Institute of Engineering and Technology" />
 </picture>
 
 <p>
