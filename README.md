@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-dark.svg?v=photo1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=photo1" />
-  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=photo1" width="100%" alt="Aryan Awasthi: data analytics, machine learning and statistical modeling, ENC at Thapar Institute of Engineering and Technology" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-dark.svg?v=repos13" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=repos13" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=repos13" width="100%" alt="Aryan Awasthi: data analytics, machine learning and statistical modeling, ENC at Thapar Institute of Engineering and Technology" />
 </picture>
 
 <p>
