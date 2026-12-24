@@ -11,7 +11,7 @@ on:
     paths:
       - scripts/update_banner.py
       - scripts/update_stats.py
-      - scripts/readme_art.py
+      - scripts/universe.py
       - .github/workflows/update-banner.yml
 
 permissions:

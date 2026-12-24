@@ -23,113 +23,137 @@
 
 </div>
 
-## About
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/about-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/about-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/about-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/about-light.svg?v=4" width="100%" alt="About: I study Electronics and Computer Engineering at Thapar Institute of Engineering and Technology and work across AI/ML, data science and applied research. I build the test before trusting the model, try every reasonable answer and prove which one is better, and ship it where people can use it." />
+</picture>
 
-<div align="center">
+<a href="https://huggingface.co/spaces/Teykik/intuity">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-intuity-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-intuity-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-intuity-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-intuity-light.svg?v=4" width="100%" alt="Currently building: INTUITY, live on Hugging Face Spaces. Speak for a minute and get a grammar score from 0 to 5 in seconds on an ordinary CPU. Pearson r 0.90 and RMSE 0.55 against human raters, cross-validated on 769 clips." />
+</picture>
+</a>
 
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/about.svg?v=3" width="100%" alt="Aryan Awasthi, ENC at Thapar Institute of Engineering and Technology, 2023 to 2027. Focus: speech and audio ML, RAG, model evaluation and data analytics. Live: INTUITY and CollegeBot. Motto: I try every reasonable answer, then prove which one is better." />
+<p align="center"><sub><a href="https://huggingface.co/spaces/Teykik/intuity">Open INTUITY</a></sub></p>
 
-</div>
+<a href="https://collegebot-thapar.streamlit.app/">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-collegebot-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-collegebot-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-collegebot-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/build-collegebot-light.svg?v=4" width="100%" alt="Currently building: CollegeBot, live on Streamlit. Answers questions about Thapar Institute from 27 documents with cited sources, or says it does not know. The right fact reaches the model 88.6 percent of the time; 0 of 3 attacks answered." />
+</picture>
+</a>
 
-## Live right now
+<p align="center"><sub><a href="https://collegebot-thapar.streamlit.app/">Open CollegeBot</a> &nbsp;/&nbsp; <a href="https://github.com/Techy-A/collegebot-rag">Source</a></sub></p>
 
-<div align="center">
+<a href="https://github.com/Techy-A/shl-grammar-scoring">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-grammar-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-grammar-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-grammar-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-grammar-light.svg?v=4" width="100%" alt="Case study 01, spoken grammar scoring: grades spontaneous spoken English from 0 to 5 with a typical error of 0.5 points against trained human raters. Out-of-fold RMSE 0.500, Pearson r 0.915." />
+</picture>
+</a>
 
-<a href="https://huggingface.co/spaces/Teykik/intuity"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/card-intuity.svg?v=3" width="49%" alt="INTUITY, live on Hugging Face: speak for a minute and get a grammar score from 0 to 5 in seconds on an ordinary CPU." /></a>
-<a href="https://collegebot-thapar.streamlit.app/"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/card-collegebot.svg?v=3" width="49%" alt="CollegeBot, live on Streamlit: answers questions about Thapar Institute with a cited source, and blocked 3 of 3 jailbreak and misuse attempts in testing." /></a>
+<a href="https://github.com/Techy-A/IMAGE-LLP-VISION">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-arena-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-arena-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-arena-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-arena-light.svg?v=4" width="100%" alt="Case study 02, text-to-image arena: fair rankings for AI image generators with 5 times fewer matches, 225 instead of 1,225, judged by five scorers and rated with Elo and Bradley-Terry." />
+</picture>
+</a>
 
-<sub>[Try INTUITY](https://huggingface.co/spaces/Teykik/intuity) &nbsp;|&nbsp; [Try CollegeBot](https://collegebot-thapar.streamlit.app/) &nbsp;|&nbsp; [CollegeBot source](https://github.com/Techy-A/collegebot-rag)</sub>
+<a href="https://github.com/Techy-A/Reporter">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-reporter-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-reporter-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-reporter-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-reporter-light.svg?v=4" width="100%" alt="Case study 03, Reporter, in progress: a self-hosted HR assistant that answers from HR policies, never invents a number, and costs nothing to run." />
+</picture>
+</a>
 
-</div>
+<a href="https://github.com/Techy-A/SAAANS">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-saaans-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-saaans-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-saaans-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/case-saaans-light.svg?v=4" width="100%" alt="Case study 04, SAAANS, capstone: an ESP32 indoor air-quality monitor that measured 1,224 micrograms of PM2.5 per cubic metre on Diwali night, with a 30-minute forecast 15.3 percent better than the baseline." />
+</picture>
+</a>
 
-## Featured work
+<p align="center"><sub><a href="https://github.com/Techy-A/shl-grammar-scoring">Spoken grammar scoring</a> &nbsp;/&nbsp; <a href="https://github.com/Techy-A/IMAGE-LLP-VISION">Text-to-image arena</a> &nbsp;/&nbsp; <a href="https://github.com/Techy-A/Reporter">Reporter</a> &nbsp;/&nbsp; <a href="https://github.com/Techy-A/SAAANS">SAAANS</a></sub></p>
 
-<div align="center">
+<a href="https://github.com/Techy-A/Kaggle">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/kaggle-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/kaggle-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/kaggle-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/kaggle-light.svg?v=4" width="100%" alt="Kaggle and research: Enveda CASMI 2026, 81 percent better at naming unknown molecules, public score 0.150 to 0.272. SHL Hiring Assessment 2026, 8 percent less error, public score 0.3463 to 0.3178. Name That LLM, 7.8 times better than chance." />
+</picture>
+</a>
 
-<a href="https://github.com/Techy-A/shl-grammar-scoring"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/card-grammar.svg?v=3" width="49%" alt="Spoken grammar scoring: grades spontaneous spoken English from 0 to 5 with a typical error of half a point against trained human raters." /></a>
-<a href="https://github.com/Techy-A/IMAGE-LLP-VISION"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/card-arena.svg?v=3" width="49%" alt="Text-to-image arena: fair rankings for AI image generators with 5 times fewer comparisons, each one like for like." /></a>
-<a href="https://github.com/Techy-A/Reporter"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/card-reporter.svg?v=3" width="49%" alt="Reporter, in progress: an HR assistant that answers from HR policies, costs nothing to run and keeps data on your own server." /></a>
-<a href="https://github.com/Techy-A/SAAANS"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/card-saaans.svg?v=3" width="49%" alt="SAAANS, capstone: an indoor air-quality monitor that measured 1,224 micrograms of PM2.5 per cubic metre on Diwali night, 2.4 times past the top of the AQI scale." /></a>
+<p align="center"><sub><a href="https://github.com/Techy-A/Kaggle">Competition code and notes</a> &nbsp;/&nbsp; <a href="https://www.kaggle.com/aryanawasthiteykik">Kaggle profile</a> &nbsp;/&nbsp; <a href="https://www.kaggle.com/code/aryanawasthiteykik/casmi26-validation-that-behaves-like-the-test">Notebook: validation that behaves like the test</a></sub></p>
 
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/experience-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/experience-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/experience-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/experience-light.svg?v=4" width="100%" alt="Experience: AI Research Intern, Data and Model Evaluation, Appy Pie (Pixazo), Noida, June to July 2026. 15 AI models ranked over 1,050 match-ups, 3 broken scoring signals caught before launch, a 22-panel cost dashboard, API forensics and a 73-model docs audit. Low Voltage Systems, Team Fateh, August 2023 to July 2024." />
+</picture>
 
-## On Kaggle
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/arsenal-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/arsenal-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/arsenal-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/arsenal-light.svg?v=4" width="100%" alt="Technical arsenal: programming and data, machine learning, generative AI, analytics and visualisation, development tools." />
+</picture>
 
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/journey-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/journey-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/journey-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/journey-light.svg?v=4" width="100%" alt="Journey: 2023 started ENC at Thapar; 2024 stock direction with ML and BiLSTM; 2025 classic ML foundations and CollegeBot; 2026 AI Research Intern at Appy Pie, three Kaggle competitions, INTUITY and CollegeBot live, SAAANS capstone; 2027 graduating." />
+</picture>
 
-<a href="https://github.com/Techy-A/Kaggle"><img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/kaggle.svg?v=3" width="100%" alt="Kaggle: Enveda CASMI 2026, my own pipeline became 81 percent better at naming unknown molecules from mass spectra. SHL Hiring Assessment 2026, 8 percent less error grading spoken English. Name That LLM, picks which of 18 AI models wrote a text 7.8 times better than chance." /></a>
-
-<sub>[Code and notes for every competition](https://github.com/Techy-A/Kaggle) &nbsp;|&nbsp; [Published notebook: CASMI26, validation that behaves like the test](https://www.kaggle.com/code/aryanawasthiteykik/casmi26-validation-that-behaves-like-the-test) &nbsp;|&nbsp; [Kaggle profile](https://www.kaggle.com/aryanawasthiteykik)</sub>
-
-</div>
-
-## Experience
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/experience.svg?v=3" width="100%" alt="AI Research Intern, Data and Model Evaluation, Appy Pie (Pixazo), Noida, June to July 2026: ranked 15 AI models head to head over 1,050 matchups, caught 3 scoring bugs before launch and automated cost tracking across 6 media types." />
-
-</div>
-
-## Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/journey.svg?v=3" width="100%" alt="Journey: 2023 started ENC at Thapar and Team Fateh, 2024 stock direction with ML and BiLSTM, 2025 CollegeBot, 2026 Appy Pie internship, Kaggle, INTUITY live and the SAAANS capstone, 2027 graduating." />
-
-</div>
-
-## Toolbox
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stack.svg?v=3" width="100%" alt="Toolbox: PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM, Hugging Face, LangChain, FAISS, Whisper, WavLM, QLoRA, Python, SQL, PostgreSQL, BigQuery, Power BI, pandas, FastAPI, Streamlit, React, Docker, ESP32 and Git." />
-
-</div>
-
-## On GitHub
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats.svg?v=16-415-44-10" width="100%" alt="GitHub activity, updated daily: public projects, contributions, active days, longest streak and top languages." />
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-dark.svg?v=16-415-44-10" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-light.svg?v=16-415-44-10" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-dark.svg?v=16-415-44-10" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-light.svg?v=16-415-44-10" width="100%" alt="Live from GitHub, updated daily: public projects, contributions this year, active days, longest streak and languages." />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/output/snake-light.svg" />
   <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph, redrawn every day." />
 </picture>
 
-</div>
-
 <details>
-<summary><b>More projects</b></summary>
+<summary><sub>More projects</sub></summary>
 <br />
 
 | Project | What it does |
 |:--|:--|
-| [Audio LLM grammar scorer](https://github.com/Techy-A/LORA_for_GPU) | Fine-tunes a 3-billion-parameter audio AI model on an ordinary 8 GB gaming GPU, then lets validation decide honestly whether it helps |
+| [Audio LLM grammar scorer](https://github.com/Techy-A/LORA_for_GPU) | Fine-tunes the 3-billion-parameter Voxtral audio model on an ordinary 8 GB GPU, then lets validation decide honestly whether it helps |
 | [Self-pruning network](https://github.com/Techy-A/Self-Pruning-Neural-Network---Tredence-Analytics) | An image classifier that switches off its own useless weights while it trains. Tredence AI Engineering case study |
-| [Stock market direction](https://github.com/Techy-A/Stock-Market-Prediction-Analysis) | Random Forest, XGBoost and BiLSTM on 50+ market signals, tested the way a trader would with a backtester |
-| [Plato Sniper](https://github.com/Amritesh-Bhardwaj/Poker) | A team poker engine that simulates 1,500+ hands per decision to choose the best move |
+| [Stock market direction](https://github.com/Techy-A/Stock-Market-Prediction-Analysis) | Random Forest, XGBoost and BiLSTM on 50+ market signals, with time-aware validation and a backtester |
+| [Plato Sniper](https://github.com/Amritesh-Bhardwaj/Poker) | A team poker engine that simulates 1,500+ hands per decision |
 | [OptiVector](https://github.com/Techy-A/OptiVector) | Turns PNG and JPG images into clean vector graphics that stay sharp at any size |
-| [MNIST digits](https://github.com/Techy-A/Classification-on-MNIST-784-) | Handwritten digit recognition with classical machine learning |
-| [California housing](https://github.com/Techy-A/California-Housing-ml) | House price prediction from census data |
-| [Iris species](https://github.com/Techy-A/Classification-of-iris-flower) | The classic first classifier: 37 of 38 flowers identified correctly |
+| [Classic ML](https://github.com/Techy-A/Classification-on-MNIST-784-) | MNIST digits, [California housing](https://github.com/Techy-A/California-Housing-ml) and [Iris species](https://github.com/Techy-A/Classification-of-iris-flower) |
 
 </details>
 
-## Education
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/connect-m-dark.svg?v=4" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/connect-m-light.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/connect-dark.svg?v=4" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/connect-light.svg?v=4" width="100%" alt="Connect: let's build something. GitHub Techy-A, LinkedIn aryan--awasthi, Kaggle aryanawasthiteykik, email aryanawasthi017@gmail.com." />
+</picture>
 
-| | |
-|:--|:--|
-| **Thapar Institute of Engineering and Technology**, Patiala | B.E. ENC (Electronics and Computer Engineering), 2023 to 2027 |
-| **JEE Main 2023** | 92.2 percentile: ahead of more than 9 in 10 candidates nationwide |
-| **Team Fateh**, low voltage systems | A gyroscope sensor system for driver signals (direction, speed, temperature), with PCB design and system-level debugging |
-
-<div align="center">
-
-**Let's build something.** See [my portfolio](https://aryanawasthi.vercel.app/), reach me on [LinkedIn](https://www.linkedin.com/in/aryan--awasthi) or at [aryanawasthi017@gmail.com](mailto:aryanawasthi017@gmail.com).
-
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/footer.svg?v=3" width="100%" alt="" />
-
-</div>
+<p align="center"><sub><a href="https://github.com/Techy-A">GitHub</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/aryan--awasthi">LinkedIn</a> &nbsp;/&nbsp; <a href="https://www.kaggle.com/aryanawasthiteykik">Kaggle</a> &nbsp;/&nbsp; <a href="mailto:aryanawasthi017@gmail.com">Email</a> &nbsp;/&nbsp; <a href="https://aryanawasthi.vercel.app/">Portfolio</a></sub></p>
