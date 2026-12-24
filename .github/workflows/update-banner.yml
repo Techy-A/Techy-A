@@ -1,6 +1,7 @@
-name: Update banner satellites
+name: Update banner and stats
 
-# One satellite per public repository. Runs daily, on demand, and when the banner script changes.
+# Redraws the banner satellites (one per public repository) and the GitHub stats card.
+# Runs daily, on demand, and when either script changes.
 on:
   schedule:
     - cron: '17 3 * * *'
@@ -9,6 +10,8 @@ on:
     branches: [main]
     paths:
       - scripts/update_banner.py
+      - scripts/update_stats.py
+      - scripts/readme_art.py
       - .github/workflows/update-banner.yml
 
 permissions:
@@ -26,10 +29,15 @@ jobs:
         run: python scripts/update_banner.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit only if the count changed
+      - name: Redraw the stats card
+        run: python scripts/update_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit only if something changed
         run: |
-          if git diff --quiet; then echo "Satellite count unchanged"; exit 0; fi
+          git add -A assets README.md
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Banner: update satellite count"
+          git commit -m "Update banner and stats"
           git push
