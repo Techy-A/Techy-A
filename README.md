@@ -91,7 +91,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats.svg?v=16-0-0-0" width="100%" alt="GitHub activity, updated daily: public projects, contributions, active days, longest streak and top languages." />
+<img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats.svg?v=16-415-44-10" width="100%" alt="GitHub activity, updated daily: public projects, contributions, active days, longest streak and top languages." />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/output/snake-dark.svg" />
