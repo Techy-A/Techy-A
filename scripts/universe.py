@@ -181,15 +181,32 @@ def _background(w, h, variant, seed, glows):
             f'<mask id="mx"><rect width="{w}" height="{h}" fill="url(#fx)"/></mask>'
             f'<mask id="my"><rect width="{w}" height="{h}" fill="url(#fy)"/></mask>')
     stars = ''
-    for _ in range(int(w * h / 5200)):
+    for _ in range(int(w * h / 3200)):
         x, y = rnd.uniform(4, w - 4), rnd.uniform(4, h - 4)
         r = rnd.choice([.55, .7, .8, .9, 1.0, 1.2, 1.5])
         o = rnd.uniform(.2, .7)
-        if rnd.random() < .12:
+        if rnd.random() < .25:
             stars += (f'<circle class="tw" cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#e6efff" style="--o:{o:.2f};opacity:{o:.2f};'
-                      f'animation-delay:-{rnd.uniform(0, 4):.1f}s"/>')
+                      f'animation-duration:{rnd.uniform(3, 7):.1f}s;animation-delay:-{rnd.uniform(0, 7):.1f}s"/>')
         else:
             stars += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#e6efff" opacity="{o:.2f}"/>'
+    # shooting stars, drawn like the banner's: a fading trail and a bright head, on their own schedule
+    defs += ('<linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
+             '<stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>'
+             '<filter id="sglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>')
+    for k in range(1 if h < 900 else 2):
+        sx, sy = rnd.uniform(.1, .6) * w, rnd.uniform(.05, .45) * h
+        ang = rnd.uniform(18, 32)
+        dist = rnd.uniform(.3, .45) * w
+        dx, dy = dist * math.cos(math.radians(ang)), dist * math.sin(math.radians(ang))
+        first, every = rnd.uniform(1.5, 8), rnd.uniform(9, 15)
+        sid = f'shoot{k}'
+        stars += (f'<g opacity="0"><g transform="rotate({ang:.1f})">'
+                  f'<line x1="-110" y1="0" x2="0" y2="0" stroke="url(#trail)" stroke-width="1.6" stroke-linecap="round"/>'
+                  f'<circle r="2.2" fill="#fff" filter="url(#sglow)"/><circle r="1.1" fill="#fff"/></g>'
+                  f'<animateTransform attributeName="transform" type="translate" values="{sx:.0f} {sy:.0f};{sx + dx:.0f} {sy + dy:.0f}" '
+                  f'dur="1.1s" begin="{first:.1f}s;{sid}.end+{every:.1f}s" id="{sid}" fill="freeze"/>'
+                  f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.7;1" dur="1.1s" begin="{first:.1f}s;{sid}.end+{every:.1f}s"/></g>')
     if variant == 'light':
         defs += f'<clipPath id="card"><rect width="{w}" height="{h}" rx="22"/></clipPath>'
         body = f'<rect width="{w}" height="{h}" fill="{SPACE}"/>{stars}'
