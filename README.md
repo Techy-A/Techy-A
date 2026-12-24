@@ -123,10 +123,10 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-dark.svg?v=16-415-44-10" />
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-light.svg?v=16-415-44-10" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-dark.svg?v=16-415-44-10" />
-  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-light.svg?v=16-415-44-10" width="100%" alt="Live from GitHub, updated daily: public projects, contributions this year, active days, longest streak and languages." />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-dark.svg?v=16-772-58-16" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-light.svg?v=16-772-58-16" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-dark.svg?v=16-772-58-16" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-light.svg?v=16-772-58-16" width="100%" alt="Live from GitHub, updated daily: public projects, contributions this year, active days, longest streak and languages." />
 </picture>
 
 <picture>
