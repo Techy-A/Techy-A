@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install the font tools the stats panel embeds its fonts with
+        run: pip install fonttools==4.69.1 brotli==1.2.1
       - name: Redraw the banner
         run: python scripts/update_banner.py
         env:
