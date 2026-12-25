@@ -4,18 +4,18 @@
  "languages": {
   "Batchfile": 240,
   "C++": 18767,
-  "CSS": 203153,
+  "CSS": 204249,
   "Cuda": 10776,
-  "Dockerfile": 355,
-  "HTML": 1089984,
+  "Dockerfile": 1046,
+  "HTML": 1090400,
   "JavaScript": 335972,
   "Jupyter Notebook": 6723768,
   "Mako": 407,
   "PLpgSQL": 4850,
   "PowerShell": 2287,
-  "Python": 2756433,
-  "Shell": 17436,
-  "TypeScript": 286396
+  "Python": 2822518,
+  "Shell": 19187,
+  "TypeScript": 290063
  },
  "projects": 16,
  "streak": 16
