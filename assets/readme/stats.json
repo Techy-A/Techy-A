@@ -1,22 +1,22 @@
 {
- "active_days": 58,
- "contributions": 773,
+ "active_days": 55,
+ "contributions": 710,
  "languages": {
   "Batchfile": 240,
   "C++": 18767,
   "CSS": 204249,
   "Cuda": 10776,
   "Dockerfile": 1046,
-  "HTML": 1090400,
+  "HTML": 1053199,
   "JavaScript": 335972,
-  "Jupyter Notebook": 6723768,
+  "Jupyter Notebook": 5533225,
   "Mako": 407,
   "PLpgSQL": 4850,
   "PowerShell": 2287,
-  "Python": 2822518,
-  "Shell": 19187,
+  "Python": 2631912,
+  "Shell": 15877,
   "TypeScript": 290063
  },
- "projects": 16,
+ "projects": 15,
  "streak": 16
 }

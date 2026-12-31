@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-dark.svg?v=repos16" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=repos16" />
-  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=repos16" width="100%" alt="Aryan Awasthi: data analytics, machine learning and statistical modeling, ENC at Thapar Institute of Engineering and Technology" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-dark.svg?v=repos15" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=repos15" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/header-light.svg?v=repos15" width="100%" alt="Aryan Awasthi: data analytics, machine learning and statistical modeling, ENC at Thapar Institute of Engineering and Technology" />
 </picture>
 
 <p>
@@ -123,10 +123,10 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-dark.svg?v=16-773-58-16" />
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-light.svg?v=16-773-58-16" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-dark.svg?v=16-773-58-16" />
-  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-light.svg?v=16-773-58-16" width="100%" alt="Live from GitHub, updated daily: public projects, contributions this year, active days, longest streak and languages." />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-dark.svg?v=15-710-55-16" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-m-light.svg?v=15-710-55-16" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-dark.svg?v=15-710-55-16" />
+  <img src="https://raw.githubusercontent.com/Techy-A/Techy-A/main/assets/readme/stats-light.svg?v=15-710-55-16" width="100%" alt="Live from GitHub, updated daily: public projects, contributions this year, active days, longest streak and languages." />
 </picture>
 
 <picture>
